@@ -46,17 +46,13 @@ _Доступно: консоль, игрок_
 
 {utility name} - строковый идентификатор интерактивного объекта (пока не используется)
 
-Пример: "/oxygenop interaction -create-block 1000 64 1000 0 10 interactive_entity_1"
+Пример: "/oxygenop interaction -create-block 1000 64 1000 0 10 interactive_block_1"
 
 _Доступно: консоль, игрок_
 
 **Удаление интерактивного объекта - блок:** "/oxygenop store -remove-block {block x} {block y} {block z} {dimension id}"
 
 Пример: "/oxygenop interaction -remove-block 1000 64 1000 0"
-
-Где:
-
-{entity id} - идентификатор сущности, можно получить с помощью команды "/oxygenc core -entity -get-id" при наведении на сущность
 
 _Доступно: консоль, игрок_
 
