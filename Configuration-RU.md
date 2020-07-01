@@ -4,7 +4,7 @@
 
 Структура файла:
 
-![](https://github.com/AustereTony-MCMods/Oxygen-Store/blob/info/wiki/images/interaction_config.png)
+![](https://github.com/AustereTony-MCMods/Oxygen-Interaction/blob/info/wiki/images/interaction_config.png)
 
 Параметры:
 
